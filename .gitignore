@@ -1,0 +1,13 @@
+# Python
+ecommerce/chatbot/.env
+ecommerce/chatbot/__pycache__/
+ecommerce/chatbot/*.pyc
+ecommerce/chatbot/.pytest_cache/
+
+# Node
+ecommerce/backend/node_modules/
+ecommerce/frontend/node_modules/
+ecommerce/frontend/dist/
+
+# Database
+ecommerce/backend/shop.db

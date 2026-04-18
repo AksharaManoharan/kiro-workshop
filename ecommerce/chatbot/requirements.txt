@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+httpx
+strands-agents
+strands-agents-tools
+boto3
+python-dotenv
+pytest
+pytest-asyncio
+httpx[test]
+hypothesis
+respx
